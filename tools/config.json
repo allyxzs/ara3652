@@ -1,0 +1,33 @@
+{
+ "n": 3652,
+ "name": "Borders & Territories Bearing & Waypoint Calculator",
+ "function": "works bearings for border stretches from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#e879f9",
+ "layout": "dial",
+ "port": 36520,
+ "defaults": [
+  48.0,
+  36.0,
+  11.0,
+  0.75
+ ],
+ "result": [
+  60.0,
+  36.87,
+  25.87,
+  80000.0
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 20 #e879f944 34 76 18 106 32 V100 #e879f976 86 44 102 14 88Z\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"8\"/><path d=\"M60 26 V94\" stroke=\"#e879f9\" stroke-width=\"6\" stroke-dasharray=\"9 8\"/></svg>"
+}
